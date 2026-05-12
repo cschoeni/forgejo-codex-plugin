@@ -1,0 +1,42 @@
+{
+  "name": "forgejo",
+  "version": "0.1.0",
+  "description": "Connect Codex to a Forgejo instance through the forgejo-mcp-server MCP bridge.",
+  "author": {
+    "name": "Local Codex Plugin",
+    "email": "noreply@example.com",
+    "url": "https://github.com/nsvk13/forgejo-mcp-server"
+  },
+  "homepage": "https://github.com/nsvk13/forgejo-mcp-server",
+  "repository": "https://github.com/nsvk13/forgejo-mcp-server",
+  "license": "GPL-3.0",
+  "keywords": [
+    "forgejo",
+    "gitea",
+    "mcp",
+    "git"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Forgejo",
+    "shortDescription": "Work with Forgejo repositories, issues, and files.",
+    "longDescription": "Adds a Forgejo MCP server so Codex can list repositories, inspect repository metadata, list and create issues, and read repository file contents from a self-hosted Forgejo instance.",
+    "developerName": "nsvk13",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://forgejo.org/",
+    "privacyPolicyURL": "https://forgejo.org/privacy-policy/",
+    "termsOfServiceURL": "https://forgejo.org/code-of-conduct/",
+    "defaultPrompt": [
+      "List my Forgejo repositories.",
+      "Show open issues in owner/repo.",
+      "Read README.md from owner/repo."
+    ],
+    "brandColor": "#FB923C"
+  }
+}

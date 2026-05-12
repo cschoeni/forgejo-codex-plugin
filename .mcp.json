@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "forgejo": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/forgejo-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "FORGEJO_BASE_URL": "https://your-forgejo-instance.example",
+        "FORGEJO_TOKEN": "your_forgejo_api_token"
+      }
+    }
+  }
+}
